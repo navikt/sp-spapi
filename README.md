@@ -2,6 +2,8 @@
 
 Spaπ deler utbetalte sykepengeperioder med ordninger for avtalefestet pensjon (AFP) utenfor Nav.
 
+Imaget heter `sp-spapi` som repoet, men Nais-applikasjonen heter av historiske grunner `spapi` og ikke `sp-spapi`.
+
 ## Hva appen gjør
 
 Konsumenten sender et fødselsnummer og et tidsrom, og får tilbake periodene med utbetalte sykepenger i tidsrommet. Appen slår opp alle fødselsnumrene personen har hatt, og henter periodene for alle. Periodene kommer både fra Spleis og fra Infotrygd. Hver utlevering blir loggført i sporingsloggen før konsumenten får svar.

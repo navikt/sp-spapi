@@ -23,7 +23,7 @@ dependencies {
     testImplementation(libs.jackson.dataformat.yaml)
     testImplementation(libs.tbd.libs.naisful.test.app)
     testImplementation(libs.tbd.libs.signed.jwt.issuer.test) {
-        // Standard-wiremock kjører på Jetty 11, som ikke finnes i Jetty-BOM-en fra no.nav.sykepenger.kotlin
+        // Standard-wiremock kjører på Jetty 11, som ikke finnes i Jetty-BOM-en fra no.nav.sykepenger.gradle-plugins.kotlin
         exclude(group = "org.wiremock", module = "wiremock")
     }
     testImplementation(libs.wiremock)
