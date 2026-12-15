@@ -1,9 +1,9 @@
 [versions]
 tbdLibs = "20261213.0952"
-sykepengerGradlePlugins = "20261213.1900"
+sykepengerGradlePlugins = "20261214.0829"
 
 [libraries]
-handlebars = "com.github.jknack:handlebars:4.5.8"
+handlebars = "com.github.jknack:handlebars:4.6.0"
 jsonassert = "org.skyscreamer:jsonassert:1.5.3"
 
 jackson-dataformat-yaml = { module = "tools.jackson.dataformat:jackson-dataformat-yaml" }
