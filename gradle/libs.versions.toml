@@ -3,7 +3,7 @@ tbdLibs = "20261213.0952"
 sykepengerGradlePlugins = "20261214.0829"
 
 [libraries]
-handlebars = "com.github.jknack:handlebars:4.6.0"
+handlebars = "com.github.jknack:handlebars:4.6.1"
 jsonassert = "org.skyscreamer:jsonassert:1.5.3"
 
 jackson-dataformat-yaml = { module = "tools.jackson.dataformat:jackson-dataformat-yaml" }
